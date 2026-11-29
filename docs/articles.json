@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T13:39:55+00:00",
+ "generated": "2026-11-29T13:39:35+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What does Psalm 22 say, and why do Christians read it as a prophecy?",
+   "slug": "what-does-psalm-22-say",
+   "rung": "practice",
+   "rung_number": 3,
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "url": "https://9nthdimension.com/ladder/practice/what-does-psalm-22-say/",
+   "words": 1128,
+   "faq": 5
+  },
   {
    "title": "Who is the Angel of the LORD in the Old Testament?",
    "slug": "who-is-the-angel-of-the-lord",
