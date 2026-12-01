@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:39:35+00:00",
+ "generated": "2026-12-01T13:39:50+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "Does Jude really quote the Book of Enoch?",
+   "slug": "does-jude-quote-enoch",
+   "rung": "awakening",
+   "rung_number": 1,
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "url": "https://9nthdimension.com/ladder/awakening/does-jude-quote-enoch/",
+   "words": 1115,
+   "faq": 5
+  },
   {
    "title": "What does Psalm 22 say, and why do Christians read it as a prophecy?",
    "slug": "what-does-psalm-22-say",
@@ -142,13 +153,9 @@
   }
  ],
  "backlog": {
-  "todo": 31,
+  "todo": 30,
   "skipped": 0,
   "next": [
-   {
-    "q": "What does Psalm 22 say, and why do Christians read it as a prophecy?",
-    "rung": "practice"
-   },
    {
     "q": "Does Jude really quote the Book of Enoch?",
     "rung": "awakening"
@@ -164,6 +171,10 @@
    {
     "q": "What is the Gospel of Thomas and why was it left out?",
     "rung": "healing"
+   },
+   {
+    "q": "What is the divine council in Psalm 82?",
+    "rung": "abiding"
    }
   ]
  }
