@@ -187,6 +187,7 @@ class Site:
     {self.socials_html('social-links')}
     <p class="footer-title">The Spiritual Ladder</p>
     <nav class="rung-nav">{nav}</nav>
+    <p class="small">Contact: <a href="mailto:contact@9nthdimension.com">contact@9nthdimension.com</a></p>
     <p class="small">&copy; {self.today.year} 9nth Dimension. Written and reviewed by the 9nth Dimension team.</p>
   </div>
 </footer>
