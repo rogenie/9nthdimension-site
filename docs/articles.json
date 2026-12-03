@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:49:31+00:00",
+ "generated": "2026-12-03T13:39:15+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What are the lost books the Bible mentions, like the Book of Jasher?",
+   "slug": "lost-books-mentioned-in-the-bible",
+   "rung": "awakening",
+   "rung_number": 1,
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "url": "https://9nthdimension.com/ladder/awakening/lost-books-mentioned-in-the-bible/",
+   "words": 1118,
+   "faq": 4
+  },
   {
    "title": "Does Jude really quote the Book of Enoch?",
    "slug": "does-jude-quote-enoch",
