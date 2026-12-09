@@ -17,7 +17,7 @@
 - {q: "What does Psalm 22 say, and why do Christians read it as a prophecy?", pillar: prophecy, rung: practice, status: published, slug: what-does-psalm-22-say}
 - {q: "Does Jude really quote the Book of Enoch?", pillar: hidden_scripture, rung: awakening, status: published, slug: does-jude-quote-enoch}
 - {q: "What are the lost books the Bible mentions, like the Book of Jasher?", pillar: hidden_scripture, rung: awakening, status: published, slug: lost-books-mentioned-in-the-bible}
-- {q: "Who was Melchizedek?", pillar: ot_mysteries, rung: purpose, status: todo}
+- {q: "Who was Melchizedek?", pillar: ot_mysteries, rung: purpose, status: published, slug: who-was-melchizedek}
 - {q: "What is the Gospel of Thomas and why was it left out?", pillar: hidden_scripture, rung: healing, status: todo}
 - {q: "What is the divine council in Psalm 82?", pillar: ot_mysteries, rung: abiding, status: todo}
 - {q: "How to read Bible prophecy without falling for date-setting", pillar: prophecy, rung: healing, status: todo}

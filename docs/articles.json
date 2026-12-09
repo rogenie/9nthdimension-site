@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:39:15+00:00",
+ "generated": "2026-12-09T13:38:40+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "Who was Melchizedek?",
+   "slug": "who-was-melchizedek",
+   "rung": "purpose",
+   "rung_number": 5,
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "url": "https://9nthdimension.com/ladder/purpose/who-was-melchizedek/",
+   "words": 1182,
+   "faq": 4
+  },
   {
    "title": "What are the lost books the Bible mentions, like the Book of Jasher?",
    "slug": "lost-books-mentioned-in-the-bible",
@@ -164,17 +175,9 @@
   }
  ],
  "backlog": {
-  "todo": 29,
+  "todo": 27,
   "skipped": 0,
   "next": [
-   {
-    "q": "What are the lost books the Bible mentions, like the Book of Jasher?",
-    "rung": "awakening"
-   },
-   {
-    "q": "Who was Melchizedek?",
-    "rung": "purpose"
-   },
    {
     "q": "What is the Gospel of Thomas and why was it left out?",
     "rung": "healing"
@@ -186,6 +189,14 @@
    {
     "q": "How to read Bible prophecy without falling for date-setting",
     "rung": "healing"
+   },
+   {
+    "q": "What is the Book of Jubilees?",
+    "rung": "foundations"
+   },
+   {
+    "q": "What does Micah 5:2 say about Bethlehem?",
+    "rung": "practice"
    }
   ]
  }
