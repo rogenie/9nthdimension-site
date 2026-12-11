@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:38:40+00:00",
+ "generated": "2026-12-11T13:38:26+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What is the Gospel of Thomas and why was it left out?",
+   "slug": "gospel-of-thomas",
+   "rung": "healing",
+   "rung_number": 4,
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "url": "https://9nthdimension.com/ladder/healing/gospel-of-thomas/",
+   "words": 987,
+   "faq": 4
+  },
   {
    "title": "Who was Melchizedek?",
    "slug": "who-was-melchizedek",
@@ -175,13 +186,9 @@
   }
  ],
  "backlog": {
-  "todo": 27,
+  "todo": 26,
   "skipped": 0,
   "next": [
-   {
-    "q": "What is the Gospel of Thomas and why was it left out?",
-    "rung": "healing"
-   },
    {
     "q": "What is the divine council in Psalm 82?",
     "rung": "abiding"
@@ -196,6 +203,10 @@
    },
    {
     "q": "What does Micah 5:2 say about Bethlehem?",
+    "rung": "practice"
+   },
+   {
+    "q": "What are the Urim and Thummim?",
     "rung": "practice"
    }
   ]
