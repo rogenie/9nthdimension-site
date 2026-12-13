@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:38:26+00:00",
+ "generated": "2026-12-13T13:38:45+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What is the divine council in Psalm 82?",
+   "slug": "divine-council-psalm-82",
+   "rung": "abiding",
+   "rung_number": 6,
+   "date": "2026-12-13",
+   "updated": "2026-12-13",
+   "url": "https://9nthdimension.com/ladder/abiding/divine-council-psalm-82/",
+   "words": 1015,
+   "faq": 4
+  },
   {
    "title": "What is the Gospel of Thomas and why was it left out?",
    "slug": "gospel-of-thomas",
@@ -186,13 +197,9 @@
   }
  ],
  "backlog": {
-  "todo": 26,
+  "todo": 25,
   "skipped": 0,
   "next": [
-   {
-    "q": "What is the divine council in Psalm 82?",
-    "rung": "abiding"
-   },
    {
     "q": "How to read Bible prophecy without falling for date-setting",
     "rung": "healing"
@@ -208,6 +215,10 @@
    {
     "q": "What are the Urim and Thummim?",
     "rung": "practice"
+   },
+   {
+    "q": "What are the Apocrypha, and should Christians read them?",
+    "rung": "healing"
    }
   ]
  }
