@@ -20,7 +20,7 @@
 - {q: "Who was Melchizedek?", pillar: ot_mysteries, rung: purpose, status: published, slug: who-was-melchizedek}
 - {q: "What is the Gospel of Thomas and why was it left out?", pillar: hidden_scripture, rung: healing, status: published, slug: gospel-of-thomas}
 - {q: "What is the divine council in Psalm 82?", pillar: ot_mysteries, rung: abiding, status: published, slug: divine-council-psalm-82}
-- {q: "How to read Bible prophecy without falling for date-setting", pillar: prophecy, rung: healing, status: todo}
+- {q: "How to read Bible prophecy without falling for date-setting", pillar: prophecy, rung: healing, status: published, slug: reading-prophecy-without-date-setting}
 - {q: "What is the Book of Jubilees?", pillar: hidden_scripture, rung: foundations, status: todo}
 - {q: "What does Micah 5:2 say about Bethlehem?", pillar: prophecy, rung: practice, status: todo}
 - {q: "What are the Urim and Thummim?", pillar: ot_mysteries, rung: practice, status: todo}

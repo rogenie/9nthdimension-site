@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:38:45+00:00",
+ "generated": "2026-12-15T13:38:23+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "How to read Bible prophecy without falling for date-setting",
+   "slug": "reading-prophecy-without-date-setting",
+   "rung": "healing",
+   "rung_number": 4,
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "url": "https://9nthdimension.com/ladder/healing/reading-prophecy-without-date-setting/",
+   "words": 991,
+   "faq": 4
+  },
   {
    "title": "What is the divine council in Psalm 82?",
    "slug": "divine-council-psalm-82",
@@ -197,13 +208,9 @@
   }
  ],
  "backlog": {
-  "todo": 25,
+  "todo": 24,
   "skipped": 0,
   "next": [
-   {
-    "q": "How to read Bible prophecy without falling for date-setting",
-    "rung": "healing"
-   },
    {
     "q": "What is the Book of Jubilees?",
     "rung": "foundations"
@@ -219,6 +226,10 @@
    {
     "q": "What are the Apocrypha, and should Christians read them?",
     "rung": "healing"
+   },
+   {
+    "q": "What is Daniel's vision of four kingdoms?",
+    "rung": "practice"
    }
   ]
  }
