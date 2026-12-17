@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:38:23+00:00",
+ "generated": "2026-12-17T13:38:26+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What is the Book of Jubilees?",
+   "slug": "book-of-jubilees",
+   "rung": "foundations",
+   "rung_number": 2,
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "url": "https://9nthdimension.com/ladder/foundations/book-of-jubilees/",
+   "words": 1062,
+   "faq": 4
+  },
   {
    "title": "How to read Bible prophecy without falling for date-setting",
    "slug": "reading-prophecy-without-date-setting",
@@ -208,13 +219,9 @@
   }
  ],
  "backlog": {
-  "todo": 24,
+  "todo": 23,
   "skipped": 0,
   "next": [
-   {
-    "q": "What is the Book of Jubilees?",
-    "rung": "foundations"
-   },
    {
     "q": "What does Micah 5:2 say about Bethlehem?",
     "rung": "practice"
@@ -230,6 +237,10 @@
    {
     "q": "What is Daniel's vision of four kingdoms?",
     "rung": "practice"
+   },
+   {
+    "q": "What happened with Saul and the medium at Endor?",
+    "rung": "healing"
    }
   ]
  }
