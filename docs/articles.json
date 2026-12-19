@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:38:26+00:00",
+ "generated": "2026-12-19T13:38:44+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What does Micah 5:2 say about Bethlehem?",
+   "slug": "micah-5-2-bethlehem",
+   "rung": "practice",
+   "rung_number": 3,
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "url": "https://9nthdimension.com/ladder/practice/micah-5-2-bethlehem/",
+   "words": 950,
+   "faq": 4
+  },
   {
    "title": "What is the Book of Jubilees?",
    "slug": "book-of-jubilees",
@@ -219,13 +230,9 @@
   }
  ],
  "backlog": {
-  "todo": 23,
+  "todo": 22,
   "skipped": 0,
   "next": [
-   {
-    "q": "What does Micah 5:2 say about Bethlehem?",
-    "rung": "practice"
-   },
    {
     "q": "What are the Urim and Thummim?",
     "rung": "practice"
@@ -241,6 +248,10 @@
    {
     "q": "What happened with Saul and the medium at Endor?",
     "rung": "healing"
+   },
+   {
+    "q": "What does Psalm 90 teach about God and time?",
+    "rung": "abiding"
    }
   ]
  }
