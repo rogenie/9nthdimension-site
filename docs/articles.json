@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:38:34+00:00",
+ "generated": "2026-12-23T13:38:53+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What is Daniel's vision of four kingdoms?",
+   "slug": "daniels-four-kingdoms",
+   "rung": "practice",
+   "rung_number": 3,
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "url": "https://9nthdimension.com/ladder/practice/daniels-four-kingdoms/",
+   "words": 1047,
+   "faq": 4
+  },
   {
    "title": "What are the Urim and Thummim?",
    "slug": "urim-and-thummim",
@@ -241,17 +252,9 @@
   }
  ],
  "backlog": {
-  "todo": 21,
-  "skipped": 0,
+  "todo": 19,
+  "skipped": 1,
   "next": [
-   {
-    "q": "What are the Apocrypha, and should Christians read them?",
-    "rung": "healing"
-   },
-   {
-    "q": "What is Daniel's vision of four kingdoms?",
-    "rung": "practice"
-   },
    {
     "q": "What happened with Saul and the medium at Endor?",
     "rung": "healing"
@@ -263,6 +266,14 @@
    {
     "q": "What did Athanasius's Easter letter of 367 say about the Bible?",
     "rung": "foundations"
+   },
+   {
+    "q": "What does Ezekiel 26 say about Tyre, and was it fulfilled?",
+    "rung": "practice"
+   },
+   {
+    "q": "What is the Tel Dan Stele and why does it matter?",
+    "rung": "awakening"
    }
   ]
  }
