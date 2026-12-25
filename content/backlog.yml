@@ -26,7 +26,7 @@
 - {q: "What are the Urim and Thummim?", pillar: ot_mysteries, rung: practice, status: published, slug: urim-and-thummim}
 - {q: "What are the Apocrypha, and should Christians read them?", pillar: hidden_scripture, rung: healing, status: skip}
 - {q: "What is Daniel's vision of four kingdoms?", pillar: prophecy, rung: practice, status: published, slug: daniels-four-kingdoms}
-- {q: "What happened with Saul and the medium at Endor?", pillar: ot_mysteries, rung: healing, status: todo}
+- {q: "What happened with Saul and the medium at Endor?", pillar: ot_mysteries, rung: healing, status: published, slug: saul-and-the-medium-at-endor}
 - {q: "What does Psalm 90 teach about God and time?", pillar: ot_mysteries, rung: abiding, status: todo}
 - {q: "What did Athanasius's Easter letter of 367 say about the Bible?", pillar: hidden_scripture, rung: foundations, status: todo}
 - {q: "What does Ezekiel 26 say about Tyre, and was it fulfilled?", pillar: prophecy, rung: practice, status: todo}

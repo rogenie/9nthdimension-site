@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:38:53+00:00",
+ "generated": "2026-12-25T13:38:46+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What happened with Saul and the medium at Endor?",
+   "slug": "saul-and-the-medium-at-endor",
+   "rung": "healing",
+   "rung_number": 4,
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "url": "https://9nthdimension.com/ladder/healing/saul-and-the-medium-at-endor/",
+   "words": 1062,
+   "faq": 4
+  },
   {
    "title": "What is Daniel's vision of four kingdoms?",
    "slug": "daniels-four-kingdoms",
@@ -252,13 +263,9 @@
   }
  ],
  "backlog": {
-  "todo": 19,
+  "todo": 18,
   "skipped": 1,
   "next": [
-   {
-    "q": "What happened with Saul and the medium at Endor?",
-    "rung": "healing"
-   },
    {
     "q": "What does Psalm 90 teach about God and time?",
     "rung": "abiding"
@@ -274,6 +281,10 @@
    {
     "q": "What is the Tel Dan Stele and why does it matter?",
     "rung": "awakening"
+   },
+   {
+    "q": "How did Jerome translate the Bible, and what is the Vulgate?",
+    "rung": "foundations"
    }
   ]
  }
