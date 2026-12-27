@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:38:46+00:00",
+ "generated": "2026-12-27T13:38:44+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What does Psalm 90 teach about God and time?",
+   "slug": "psalm-90-god-and-time",
+   "rung": "abiding",
+   "rung_number": 6,
+   "date": "2026-12-27",
+   "updated": "2026-12-27",
+   "url": "https://9nthdimension.com/ladder/abiding/psalm-90-god-and-time/",
+   "words": 1060,
+   "faq": 4
+  },
   {
    "title": "What happened with Saul and the medium at Endor?",
    "slug": "saul-and-the-medium-at-endor",
@@ -263,13 +274,9 @@
   }
  ],
  "backlog": {
-  "todo": 18,
+  "todo": 17,
   "skipped": 1,
   "next": [
-   {
-    "q": "What does Psalm 90 teach about God and time?",
-    "rung": "abiding"
-   },
    {
     "q": "What did Athanasius's Easter letter of 367 say about the Bible?",
     "rung": "foundations"
@@ -285,6 +292,10 @@
    {
     "q": "How did Jerome translate the Bible, and what is the Vulgate?",
     "rung": "foundations"
+   },
+   {
+    "q": "What does the Bible say about the fall of Babylon in Isaiah 13 and Jeremiah 51?",
+    "rung": "practice"
    }
   ]
  }
