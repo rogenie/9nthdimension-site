@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:38:44+00:00",
+ "generated": "2026-12-29T13:38:48+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What did Athanasius's Easter letter of 367 say about the Bible?",
+   "slug": "athanasius-easter-letter-367",
+   "rung": "foundations",
+   "rung_number": 2,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "url": "https://9nthdimension.com/ladder/foundations/athanasius-easter-letter-367/",
+   "words": 1035,
+   "faq": 4
+  },
   {
    "title": "What does Psalm 90 teach about God and time?",
    "slug": "psalm-90-god-and-time",
@@ -274,13 +285,9 @@
   }
  ],
  "backlog": {
-  "todo": 17,
+  "todo": 16,
   "skipped": 1,
   "next": [
-   {
-    "q": "What did Athanasius's Easter letter of 367 say about the Bible?",
-    "rung": "foundations"
-   },
    {
     "q": "What does Ezekiel 26 say about Tyre, and was it fulfilled?",
     "rung": "practice"
@@ -296,6 +303,10 @@
    {
     "q": "What does the Bible say about the fall of Babylon in Isaiah 13 and Jeremiah 51?",
     "rung": "practice"
+   },
+   {
+    "q": "What is Hezekiah's Tunnel?",
+    "rung": "awakening"
    }
   ]
  }
