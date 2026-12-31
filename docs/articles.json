@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:38:48+00:00",
+ "generated": "2026-12-31T13:39:04+00:00",
  "site": "https://9nthdimension.com/",
  "cadence_days": 2,
  "rungs": [
@@ -41,6 +41,17 @@
   }
  ],
  "articles": [
+  {
+   "title": "What does Ezekiel 26 say about Tyre, and was it fulfilled?",
+   "slug": "ezekiel-26-tyre",
+   "rung": "practice",
+   "rung_number": 3,
+   "date": "2026-12-31",
+   "updated": "2026-12-31",
+   "url": "https://9nthdimension.com/ladder/practice/ezekiel-26-tyre/",
+   "words": 984,
+   "faq": 4
+  },
   {
    "title": "What did Athanasius's Easter letter of 367 say about the Bible?",
    "slug": "athanasius-easter-letter-367",
@@ -285,13 +296,9 @@
   }
  ],
  "backlog": {
-  "todo": 16,
+  "todo": 15,
   "skipped": 1,
   "next": [
-   {
-    "q": "What does Ezekiel 26 say about Tyre, and was it fulfilled?",
-    "rung": "practice"
-   },
    {
     "q": "What is the Tel Dan Stele and why does it matter?",
     "rung": "awakening"
@@ -306,6 +313,10 @@
    },
    {
     "q": "What is Hezekiah's Tunnel?",
+    "rung": "awakening"
+   },
+   {
+    "q": "What is the Pilate Stone?",
     "rung": "awakening"
    }
   ]
